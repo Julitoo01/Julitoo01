@@ -1,14 +1,14 @@
 <!-- ================= CABECERA ANIMADA ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1B5E20,100:C6FF00&height=220&section=header&text=Julio%20Lapuente&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42" width="100%" alt="Cabecera"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:1E3A8A,65:7C3AED,100:22D3EE&height=220&section=header&text=Julio%20Lapuente&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42" width="100%" alt="Cabecera"/>
 </p>
 
 <!-- ================= TEXTO QUE SE ESCRIBE SOLO ================= -->
 <p align="center">
   <a href="https://github.com/Julitoo01">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=C6FF00&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+Angular+%C2%B7+JavaScript+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%C2%B7+Vite+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Docker+%C2%B7+Kubernetes+%F0%9F%90%B3;Cloud+con+AWS+%E2%98%81%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+nube+%F0%9F%9A%80"/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=2E7D32&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+Angular+%C2%B7+JavaScript+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%C2%B7+Vite+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Docker+%C2%B7+Kubernetes+%F0%9F%90%B3;Cloud+con+AWS+%E2%98%81%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+nube+%F0%9F%9A%80" alt="Typing SVG"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+Angular+%C2%B7+JavaScript+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%C2%B7+Vite+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Docker+%C2%B7+Kubernetes+%F0%9F%90%B3;Cloud+con+AWS+%E2%98%81%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+nube+%F0%9F%9A%80"/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=2563EB&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+Angular+%C2%B7+JavaScript+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%C2%B7+Vite+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Docker+%C2%B7+Kubernetes+%F0%9F%90%B3;Cloud+con+AWS+%E2%98%81%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+nube+%F0%9F%9A%80" alt="Typing SVG"/>
     </picture>
   </a>
 </p>
@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/julio-eugenio-lapuente-junquera-1172b0325/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Julitoo01&style=for-the-badge&color=C6FF00&label=VISITAS" alt="Visitas"/>
+  <img src="https://komarev.com/ghpvc/?username=Julitoo01&style=for-the-badge&color=7C3AED&label=VISITAS" alt="Visitas"/>
 </p>
 
 ---
@@ -81,7 +81,7 @@
         <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
         <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/>
       </p>
-      <a href="https://github.com/Julitoo01/RANKINGCORU"><img src="https://img.shields.io/badge/Ver_código-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
+      <a href="https://github.com/Julitoo01/RANKINGCORU"><img src="https://img.shields.io/badge/Ver_código-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
     </td>
   </tr>
 </table>
@@ -96,7 +96,7 @@
         <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
         <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
       </p>
-      <a href="https://github.com/Julitoo01/padel-web"><img src="https://img.shields.io/badge/Ver_código-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
+      <a href="https://github.com/Julitoo01/padel-web"><img src="https://img.shields.io/badge/Ver_código-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>🌍 <a href="https://github.com/Julitoo01/sidequest2.0">sidequest2.0</a></h3>
@@ -105,7 +105,7 @@
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
       </p>
-      <a href="https://github.com/Julitoo01/sidequest2.0"><img src="https://img.shields.io/badge/Ver_código-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
+      <a href="https://github.com/Julitoo01/sidequest2.0"><img src="https://img.shields.io/badge/Ver_código-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
     </td>
   </tr>
 </table>
@@ -115,7 +115,7 @@
 ## 📊 Actividad
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Julitoo01&hide_border=true&background=0D1117&ring=C6FF00&fire=C6FF00&currStreakLabel=C6FF00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&locale=es" height="165" alt="Racha"/>
+  <img src="https://streak-stats.demolab.com?user=Julitoo01&hide_border=true&background=0D1117&ring=22D3EE&fire=7C3AED&currStreakLabel=22D3EE&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&locale=es" height="165" alt="Racha"/>
 </p>
 
 <!-- ================= SERPIENTE QUE SE COME TUS CONTRIBUCIONES ================= -->
@@ -130,5 +130,5 @@
 
 <!-- ================= PIE ANIMADO ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6FF00,50:1B5E20,100:0D1117&height=120&section=footer" width="100%" alt="Pie"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,35:7C3AED,70:1E3A8A,100:0D1117&height=120&section=footer" width="100%" alt="Pie"/>
 </p>
