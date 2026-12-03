@@ -46,7 +46,7 @@
 
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Mi stack por categorías: frontend (React, Angular, JavaScript, HTML5, CSS3, Bootstrap, Vite), backend (Python, Flask, SQLAlchemy, JWT, Stripe), bases de datos (PostgreSQL, SQLite), DevOps y cloud (Docker, Kubernetes, AWS) y herramientas (Git, GitHub, VS Code)"/>
+  <img src="./assets/stack-clash.svg" width="100%" alt="Mis tecnologías chocando de dos en dos y explotando: React, Angular, JavaScript, HTML5, CSS3, Bootstrap, Vite, Python, Flask, SQLAlchemy, PostgreSQL, SQLite, JWT, Stripe, Docker, Kubernetes, AWS, Git, GitHub y VS Code"/>
 </p>
 
 
