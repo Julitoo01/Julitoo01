@@ -45,7 +45,7 @@
 ## ⚡ Stack
 
 <p align="center">
-  <img src="./assets/tech-bounce.svg" width="100%" alt="Logos de mis tecnologías rebotando: cada vez que tocan un borde cambian a otra"/>
+  <img src="./assets/tech-bounce.svg" width="100%" alt="Los logos de mis 20 tecnologías rebotando: cada vez que tocan un borde cambian a otra"/>
 </p>
 
 <p align="center">
