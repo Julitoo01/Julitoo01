@@ -45,6 +45,10 @@
 ## ⚡ Stack
 
 <p align="center">
+  <img src="./assets/tech-bounce.svg" width="100%" alt="Logos de mis tecnologías rebotando: cada vez que tocan un borde cambian a otra"/>
+</p>
+
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,angular,js,html,css,bootstrap,vite,python,flask,postgres,sqlite,docker,kubernetes,aws,git,github,vscode&perline=9&theme=dark" alt="Tecnologías"/>
   </a>
