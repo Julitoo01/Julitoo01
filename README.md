@@ -46,9 +46,7 @@
 
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,angular,js,html,css,bootstrap,vite,python,flask,postgres,sqlite,docker,kubernetes,aws,git,github,vscode&perline=9&theme=dark" alt="Tecnologías"/>
-  </a>
+  <img src="./assets/stack.svg" width="100%" alt="Mi stack por categorías: frontend (React, Angular, JavaScript, HTML5, CSS3, Bootstrap, Vite), backend (Python, Flask, SQLAlchemy, JWT, Stripe), bases de datos (PostgreSQL, SQLite), DevOps y cloud (Docker, Kubernetes, AWS) y herramientas (Git, GitHub, VS Code)"/>
 </p>
 
 
