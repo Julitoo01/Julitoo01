@@ -7,8 +7,8 @@
 <p align="center">
   <a href="https://github.com/Julitoo01">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=C6FF00&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+JavaScript+%C2%B7+Vite+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+base+de+datos+%F0%9F%A7%A9;Aprendiendo+AWS+%E2%98%81%EF%B8%8F"/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=2E7D32&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+JavaScript+%C2%B7+Vite+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+base+de+datos+%F0%9F%A7%A9;Aprendiendo+AWS+%E2%98%81%EF%B8%8F" alt="Typing SVG"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=C6FF00&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+Angular+%C2%B7+JavaScript+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%C2%B7+Vite+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Docker+%C2%B7+Kubernetes+%F0%9F%90%B3;Cloud+con+AWS+%E2%98%81%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+nube+%F0%9F%9A%80"/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=2E7D32&center=true&vCenter=true&width=700&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%C2%B7+Angular+%C2%B7+JavaScript+%E2%9A%9B%EF%B8%8F;HTML5+%C2%B7+CSS3+%C2%B7+Bootstrap+%C2%B7+Vite+%F0%9F%8E%A8;Python+%C2%B7+Flask+%C2%B7+APIs+REST+%F0%9F%90%8D;SQLAlchemy+%C2%B7+PostgreSQL+%C2%B7+SQLite+%F0%9F%97%84%EF%B8%8F;Docker+%C2%B7+Kubernetes+%F0%9F%90%B3;Cloud+con+AWS+%E2%98%81%EF%B8%8F;Autenticaci%C3%B3n+con+JWT+%F0%9F%94%90;Pagos+online+con+Stripe+%F0%9F%92%B3;Git+%C2%B7+GitHub+%C2%B7+Trabajo+en+equipo+%F0%9F%A4%9D;Del+frontend+a+la+nube+%F0%9F%9A%80" alt="Typing SVG"/>
     </picture>
   </a>
 </p>
@@ -28,8 +28,9 @@
   <tr>
     <td width="50%" valign="top">
       <p>💻 <b>Desarrollador Full-Stack</b><br/>Construyo aplicaciones web completas, de la interfaz a la base de datos.</p>
-      <p>🎨 <b>Frontend</b><br/>React · JavaScript · HTML · CSS</p>
+      <p>🎨 <b>Frontend</b><br/>React · Angular · JavaScript · HTML · CSS</p>
       <p>⚙️ <b>Backend</b><br/>Python · Flask · SQLAlchemy · SQL</p>
+      <p>☁️ <b>DevOps y cloud</b><br/>Docker · Kubernetes · AWS</p>
     </td>
     <td width="50%" valign="top">
       <p>🎯 <b>Enfoque</b><br/>Producto primero: entender al usuario antes de escribir código.</p>
@@ -45,14 +46,10 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,js,html,css,vite,python,flask,postgres,sqlite,git,github,vscode&perline=6&theme=dark" alt="Tecnologías"/>
+    <img src="https://skillicons.dev/icons?i=react,angular,js,html,css,bootstrap,vite,python,flask,postgres,sqlite,docker,kubernetes,aws,git,github,vscode&perline=9&theme=dark" alt="Tecnologías"/>
   </a>
 </p>
 
-<p align="center"><b>🌱 Aprendiendo ahora</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS"/>
-</p>
 
 ---
 
