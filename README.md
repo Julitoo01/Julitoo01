@@ -24,16 +24,20 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Sobre mí
 
-```js
-const julio = {
-  rol:        "Full-Stack Developer",
-  frontend:   ["React", "JavaScript", "HTML", "CSS"],
-  backend:    ["Python", "Flask", "SQLAlchemy", "SQL"],
-  enfoque:    "Producto primero: entender al usuario antes de escribir código",
-  deporte:    "Pádel de competición 🎾",
-  misión:     "Crear tecnología deportiva que los jugadores usen de verdad",
-};
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>💻 <b>Desarrollador Full-Stack</b><br/>Construyo aplicaciones web completas, de la interfaz a la base de datos.</p>
+      <p>🎨 <b>Frontend</b><br/>React · JavaScript · HTML · CSS</p>
+      <p>⚙️ <b>Backend</b><br/>Python · Flask · SQLAlchemy · SQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <p>🎯 <b>Enfoque</b><br/>Producto primero: entender al usuario antes de escribir código.</p>
+      <p>🎾 <b>Deporte</b><br/>Jugador de pádel de competición.</p>
+      <p>🚀 <b>Misión</b><br/>Crear tecnología deportiva que los jugadores usen de verdad.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
