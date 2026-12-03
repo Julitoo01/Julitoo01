@@ -1,6 +1,6 @@
 <!-- ================= CABECERA ANIMADA ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:1E3A8A,65:7C3AED,100:22D3EE&height=220&section=header&text=Julio%20Lapuente&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42" width="100%" alt="Cabecera"/>
+  <img src="./assets/header.svg" width="100%" alt="Julio Lapuente, con los logos de sus 20 tecnologías rebotando por detrás"/>
 </p>
 
 <!-- ================= TEXTO QUE SE ESCRIBE SOLO ================= -->
@@ -44,9 +44,6 @@
 
 ## ⚡ Stack
 
-<p align="center">
-  <img src="./assets/tech-bounce.svg" width="100%" alt="Los logos de mis 20 tecnologías rebotando: cada vez que tocan un borde cambian a otra"/>
-</p>
 
 <p align="center">
   <a href="https://skillicons.dev">
