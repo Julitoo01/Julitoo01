@@ -49,29 +49,44 @@ const julio = {
 
 ## 🚀 Proyectos destacados
 
-<p align="center">
-  <a href="https://github.com/Julitoo01/padel-web">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Julitoo01&repo=padel-web&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=C6FF00&icon_color=C6FF00" alt="padel-web"/>
-  </a>
-  <a href="https://github.com/Julitoo01/RANKINGCORU">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Julitoo01&repo=RANKINGCORU&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=C6FF00&icon_color=C6FF00" alt="RANKINGCORU"/>
-  </a>
-  <a href="https://github.com/Julitoo01/sidequest2.0">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Julitoo01&repo=sidequest2.0&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=C6FF00&icon_color=C6FF00" alt="sidequest2.0"/>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🎾 <a href="https://github.com/Julitoo01/padel-web">padel-web</a></h3>
+      <p>Aplicación web para el mundo del pádel, con frontend en React y API en Flask.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
+      </p>
+      <a href="https://github.com/Julitoo01/padel-web"><img src="https://img.shields.io/badge/Ver_proyecto-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto"/></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏆 <a href="https://github.com/Julitoo01/RANKINGCORU">RANKINGCORU</a></h3>
+      <p>Proyecto de ranking desarrollado en JavaScript.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+      </p>
+      <a href="https://github.com/Julitoo01/RANKINGCORU"><img src="https://img.shields.io/badge/Ver_proyecto-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto"/></a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌍 <a href="https://github.com/Julitoo01/sidequest2.0">sidequest2.0</a></h3>
+      <p>Red social para el mundo físico: conecta a la gente desde la pantalla para que salga a la calle. Proyecto en equipo.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+      </p>
+      <a href="https://github.com/Julitoo01/sidequest2.0"><img src="https://img.shields.io/badge/Ver_proyecto-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto"/></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📊 Actividad
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Julitoo01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C6FF00&icon_color=C6FF00&text_color=FFFFFF&count_private=true" height="165" alt="Estadísticas"/>
   <img src="https://streak-stats.demolab.com?user=Julitoo01&hide_border=true&background=0D1117&ring=C6FF00&fire=C6FF00&currStreakLabel=C6FF00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&locale=es" height="165" alt="Racha"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Julitoo01&bg_color=0D1117&color=FFFFFF&line=C6FF00&point=FFFFFF&area=true&area_color=1B5E20&hide_border=true" width="100%" alt="Gráfico de actividad"/>
 </p>
 
 <!-- ================= SERPIENTE QUE SE COME TUS CONTRIBUCIONES ================= -->
