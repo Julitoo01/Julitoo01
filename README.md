@@ -6,7 +6,10 @@
 <!-- ================= TEXTO QUE SE ESCRIBE SOLO ================= -->
 <p align="center">
   <a href="https://github.com/Julitoo01">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=C6FF00&center=true&vCenter=true&width=600&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%2B+Python+%2B+Flask+%2B+SQL;Jugador+de+p%C3%A1del+de+competici%C3%B3n+%F0%9F%8E%BE;Construyo+tecnolog%C3%ADa+para+el+deporte+%F0%9F%9A%80" alt="Typing SVG"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=C6FF00&center=true&vCenter=true&width=600&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%2B+Python+%2B+Flask+%2B+SQL;Jugador+de+p%C3%A1del+de+competici%C3%B3n+%F0%9F%8E%BE;Construyo+tecnolog%C3%ADa+para+el+deporte+%F0%9F%9A%80"/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2E7D32&center=true&vCenter=true&width=600&lines=Desarrollador+Full-Stack+%F0%9F%92%BB;React+%2B+Python+%2B+Flask+%2B+SQL;Jugador+de+p%C3%A1del+de+competici%C3%B3n+%F0%9F%8E%BE;Construyo+tecnolog%C3%ADa+para+el+deporte+%F0%9F%9A%80" alt="Typing SVG"/>
+    </picture>
   </a>
 </p>
 
