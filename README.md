@@ -49,38 +49,66 @@
   </a>
 </p>
 
+<p align="center"><b>🌱 Aprendiendo ahora</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS"/>
+</p>
+
 ---
 
 ## 🚀 Proyectos destacados
 
+### 🏆 [Fuera de Pista](https://github.com/Julitoo01/RANKINGCORU) · Ranking social de pádel
+
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="60%" valign="top">
+      <p>Aplicación web <b>full-stack</b> para gestionar una liga de pádel: ranking por niveles, partidos abiertos, resultados validados por los rivales y temporadas con inscripción y pago.</p>
+      <ul>
+        <li>🔐 Autenticación con <b>JWT</b> y roles de jugador y administrador</li>
+        <li>🧮 Ranking calculado en el servidor, con mínimo de partidos para clasificar</li>
+        <li>🎾 El ganador se deduce del marcador (misma lógica en frontend y backend)</li>
+        <li>💳 Pago de la inscripción con <b>Stripe Checkout</b> o pago manual</li>
+        <li>🔔 Avisos en la web y por email · interfaz en español e inglés</li>
+        <li>🗄️ Migraciones de base de datos con <b>Alembic</b></li>
+      </ul>
+    </td>
+    <td width="40%" valign="top" align="center">
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/>
+      </p>
+      <a href="https://github.com/Julitoo01/RANKINGCORU"><img src="https://img.shields.io/badge/Ver_código-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🎾 <a href="https://github.com/Julitoo01/padel-web">padel-web</a></h3>
-      <p>Aplicación web para el mundo del pádel, con frontend en React y API en Flask.</p>
+      <p>Aplicación web para el mundo del pádel, con frontend en React y API REST en Flask.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
         <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
         <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
       </p>
-      <a href="https://github.com/Julitoo01/padel-web"><img src="https://img.shields.io/badge/Ver_proyecto-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto"/></a>
+      <a href="https://github.com/Julitoo01/padel-web"><img src="https://img.shields.io/badge/Ver_código-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
     </td>
-    <td width="33%" valign="top">
-      <h3>🏆 <a href="https://github.com/Julitoo01/RANKINGCORU">RANKINGCORU</a></h3>
-      <p>Proyecto de ranking desarrollado en JavaScript.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-      </p>
-      <a href="https://github.com/Julitoo01/RANKINGCORU"><img src="https://img.shields.io/badge/Ver_proyecto-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto"/></a>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🌍 <a href="https://github.com/Julitoo01/sidequest2.0">sidequest2.0</a></h3>
       <p>Red social para el mundo físico: conecta a la gente desde la pantalla para que salga a la calle. Proyecto en equipo.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
       </p>
-      <a href="https://github.com/Julitoo01/sidequest2.0"><img src="https://img.shields.io/badge/Ver_proyecto-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver proyecto"/></a>
+      <a href="https://github.com/Julitoo01/sidequest2.0"><img src="https://img.shields.io/badge/Ver_código-1B5E20?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a>
     </td>
   </tr>
 </table>
