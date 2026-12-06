@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="300" viewBox="0 0 410 300" role="img" aria-label="sidequest2.0: red social para el mundo físico, hecha en equipo con React y JavaScript">
+<title>sidequest2.0: red social para el mundo físico, hecha en equipo con React y JavaScript</title>
+<style>
+.grid { animation: drift 10s linear infinite; }
+@keyframes drift { from { transform: translate(0,0); } to { transform: translate(40px,40px); } }
+.cur { animation: blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rm { opacity: 1 !important; } }
+
+.route { stroke-dasharray: 6 6; animation: dash 1.2s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -24; } }
+.pin { animation: pin 1.4s ease-in-out infinite; }
+@keyframes pin { 50% { transform: translateY(-6px); } }
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-out infinite; }
+@keyframes pulse { from { transform: scale(.3); opacity: .8; } to { transform: scale(2.4); opacity: 0; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="0.55" stop-color="#101A3A"/><stop offset="1" stop-color="#1A1240"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E3A8A"/><stop offset="0.5" stop-color="#7C3AED"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2563EB" stroke-opacity="0.12"/></pattern>
+<clipPath id="panel"><rect x="1" y="1" width="408" height="298" rx="18"/></clipPath></defs>
+<g clip-path="url(#panel)">
+  <rect width="410" height="300" fill="url(#bg)"/>
+  <rect class="grid" x="-40" y="-40" width="490" height="380" fill="url(#grid)"/>
+  <rect width="410" height="34" fill="#0B1020" fill-opacity="0.75"/>
+  <circle cx="22" cy="17" r="5.5" fill="#FF5F56"/><circle cx="40" cy="17" r="5.5" fill="#FFBD2E"/><circle cx="58" cy="17" r="5.5" fill="#27C93F"/>
+  <text x="205.0" y="22" text-anchor="middle" font-family="Fira Code, JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#94A3B8">sidequest2.0</text>
+  <text x="24" y="78" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="800" font-size="26" fill="#FFFFFF">sidequest2.0</text><text x="24" y="102" font-family="Fira Code, JetBrains Mono, Consolas, monospace" font-size="12.5" fill="#22D3EE">// proyecto en equipo</text><text font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1"><tspan x="24" y="176">Red social para el mundo físico:</tspan><tspan x="24" y="198">conecta a la gente desde la pantalla</tspan><tspan x="24" y="220">para que salga a la calle.</tspan></text><g transform="translate(24,240)"><svg width="34" height="34" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60"/><path fill="#00D8FF" d="M128.001 146.951C138.305 146.951 146.657 138.598 146.657 128.295C146.657 117.992 138.305 109.639 128.001 109.639C117.698 109.639 109.345 117.992 109.345 128.295C109.345 138.598 117.698 146.951 128.001 146.951Z"/><path fill-rule="evenodd" stroke="#00D8FF" stroke-width="8.911" d="M128.002 90.3633C153.05 90.3633 176.319 93.9575 193.864 99.9976C215.003 107.275 228 118.306 228 128.295C228 138.704 214.226 150.423 191.525 157.944C174.363 163.63 151.779 166.598 128.002 166.598C103.624 166.598 80.5389 163.812 63.1834 157.881C41.2255 150.376 28 138.506 28 128.295C28 118.387 40.4096 107.441 61.2515 100.175C78.8617 94.0353 102.705 90.3633 127.998 90.3633H128.002Z" clip-rule="evenodd"/><path fill-rule="evenodd" stroke="#00D8FF" stroke-width="8.911" d="M94.9811 109.438C107.495 87.7402 122.232 69.3783 136.23 57.1971C153.094 42.5206 169.144 36.7728 177.796 41.7623C186.813 46.9623 190.084 64.7496 185.259 88.1712C181.614 105.879 172.9 126.925 161.021 147.523C148.842 168.641 134.897 187.247 121.09 199.315C103.619 214.587 86.7284 220.114 77.8833 215.013C69.3003 210.067 66.0181 193.846 70.1356 172.161C73.6145 153.838 82.3451 131.349 94.977 109.438L94.9811 109.438Z" clip-rule="evenodd"/><path fill-rule="evenodd" stroke="#00D8FF" stroke-width="8.911" d="M95.0123 147.578C82.4633 125.904 73.9194 103.962 70.3531 85.7517C66.0602 63.8109 69.0954 47.0355 77.7401 42.0315C86.7485 36.8163 103.792 42.866 121.674 58.7437C135.194 70.7479 149.077 88.8052 160.99 109.383C173.204 130.481 182.358 151.856 185.919 169.844C190.425 192.608 186.778 210.001 177.941 215.116C169.367 220.08 153.676 214.825 136.945 200.427C122.809 188.263 107.685 169.468 95.0123 147.578Z" clip-rule="evenodd"/></svg></g><g transform="translate(66,240)"><svg width="34" height="34" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="60" fill="#F0DB4F"/>
+<path d="M67.3117 213.932L86.9027 202.076C90.6821 208.777 94.1202 214.447 102.367 214.447C110.272 214.447 115.256 211.355 115.256 199.327V117.529H139.314V199.667C139.314 224.584 124.708 235.926 103.398 235.926C84.1533 235.926 72.9819 225.959 67.3113 213.93" fill="#323330"/>
+<path d="M152.381 211.354L171.969 200.013C177.126 208.434 183.828 214.62 195.684 214.62C205.653 214.62 212.009 209.636 212.009 202.762C212.009 194.514 205.479 191.592 194.481 186.782L188.468 184.203C171.111 176.815 159.597 167.535 159.597 147.945C159.597 129.901 173.345 116.153 194.826 116.153C210.12 116.153 221.118 121.481 229.022 135.4L210.291 147.429C206.166 140.04 201.7 137.119 194.826 137.119C187.78 137.119 183.312 141.587 183.312 147.429C183.312 154.646 187.78 157.568 198.09 162.037L204.104 164.614C224.553 173.379 236.067 182.313 236.067 202.418C236.067 224.072 219.055 235.928 196.2 235.928C173.861 235.928 159.426 225.274 152.381 211.354" fill="#323330"/>
+</svg></g><rect x="236" y="244" width="150" height="34" rx="17" fill="#7C3AED" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.6"/><text x="311" y="266" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="14" fill="#E9D5FF">Ver código  →</text><rect x="214" y="58" width="176" height="96" rx="8" fill="#0F172A" stroke="#334155"/><path d="M214 88 H390 M214 124 H390 M264 58 V154 M334 58 V154" stroke="#1E293B" stroke-width="7"/><path class="route" d="M236 138 C274 138 264 88 309 92 S354 118 364 92" fill="none" stroke="#22D3EE" stroke-width="2.5"/><circle cx="236" cy="138" r="5" fill="#A78BFA"/><circle class="pulse" cx="364" cy="92" r="8" fill="#F472B6"/><g class="pin"><path d="M364 92 c-9 -12 -9 -26 0 -26 c9 0 9 14 0 26z" fill="#EC4899"/><circle cx="364" cy="74" r="3.5" fill="#FFF"/></g>
+</g>
+<rect x="1" y="1" width="408" height="298" rx="18" fill="none" stroke="url(#edge)" stroke-width="2"/>
+</svg>
